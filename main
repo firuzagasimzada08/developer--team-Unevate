@@ -1,0 +1,27 @@
+git clone <repo-url>
+cd developer-team-<Unevate>
+git switch -c feature/nihadjafarov
+
+cat << 'EOF' > goals.md
+# Öyrənmə Məqsədləri
+1. Yerli və uzaq repozitoriya (`clone`, `push`, `pull`) axınını sərbəst icra etmək.
+2. Hər tapşırıq üçün ayrı `feature` branch yaratmaq və `main` branch-i təmiz saxlamaq.
+3. Dəyişiklikləri kiçik, aydın və mənalı commit-lərə bölmək.
+4. Pull Request açmaq və komanda yoldaşının koduna konstruktiv rəy yazmaq.
+5. Merge conflict yarandıqda dəyişiklikləri itirmədən birlikdə həll etmək.
+EOF
+
+git add goals.md
+git commit -m "Add five team learning goals for Git and GitHub"
+
+cat << 'EOF' > project-ideas.md
+# Layihə İdeyaları
+1. **Dərs Cədvəli və Xatırladıcı:** Tələbələr üçün həftəlik dərsləri və deadline-ları bir paneldə göstərən veb tətbiq.
+2. **Xərc Bölüşdürücü:** Qrup gəzintiləri və ortaq layihələr zamanı xərcləri avtomatik hesablayan alət.
+3. **Sürətli Flashcard Platforması:** İmtahanlara hazırlıq üçün sual-cavab kartları yaradan və təkrar vaxtını izləyən tətbiq.
+EOF
+
+git add project-ideas.md
+git commit -m "Add three project ideas with short descriptions"
+
+git push -u origin feature/nihadjafarov
